@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>Създател:Али Маринов
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Цени на горивата</title>
+  <!-- Връзка към CSS -->
+  <link rel="stylesheet" href="style.css">
+  <!-- Chart.js за графиката -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head><meta name="description" content="Актуални цени на горивата в България (A95, A98, дизел) с динамична графика, стрелки за промяна на цените и мобилен дизайн. Създадено от Али Маринов.">
+
+<body>
+
+  <h1>⛽ Цени на горивата в България</h1>
+
+  <!-- Бутоните за валута -->
+  <div class="currency-switch">
+    <button id="to-eur">EUR</button>
+    <button id="to-bgn">BGN</button>
+  </div>
+<div id="localFuel">
+  Зареждане на информация за твоето местоположение...
+</div>
+
+  <!-- Карти за горивата -->
+  <div class="cards">
+    <div class="card">
+      <h2>Бензин A95</h2>
+      <p class="price" id="a95">--</p>
+    </div>
+
+    <div class="card">
+      <h2>Бензин A98</h2>
+      <p class="price" id="a98">--</p>
+    </div>
+
+    <div class="card">
+      <h2>Дизел</h2>
+      <p class="price" id="diesel">--</p>
+    </div>
+  </div>
+
+  <!-- Графика за цените -->
+  <canvas id="fuelChart" width="600" height="300"></canvas>
+
+  <!-- Връзка към JS -->
+  <script src="app.js"></script>
+</body>
+</html>
